@@ -1,0 +1,10 @@
+
+body{font-family:Arial;margin:0;background:#eef4ff}
+.topbar{display:flex;justify-content:space-between;padding:20px;background:#13294b;color:white}
+nav a{color:white;margin:0 12px;text-decoration:none}
+.hero{text-align:center;padding:80px 20px;background:white}
+.btn,button{background:#13294b;color:white;padding:12px 18px;border:none;border-radius:8px;text-decoration:none}
+.features,.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;padding:30px}
+.card,.panel,.auth{background:white;border-radius:14px;padding:20px;box-shadow:0 4px 12px rgba(0,0,0,.08)}
+.auth{max-width:400px;margin:60px auto;display:flex;flex-direction:column;gap:12px}
+input,textarea,select{padding:12px}
